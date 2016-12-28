@@ -5,9 +5,9 @@ SkyClaims is an Island Management plugin that Integrates with [GriefPrevention](
 ## Features
 - Allows simple creation of Islands for players
 - Automatic management of GriefPrevention Claims to protect Islands
-- Allows Spawning on your Island at a configurable location
+- Allows spawning on your Island at a configurable location
 - Easily work in teams by using GriefPrevention Trust Commands
-- Allows changing biomes of blocks, chunk or entire Islands.
+- Allows changing biomes of blocks, chunks or entire Islands
 
 ## Commands
 - [Commands](https://github.com/Mohron/SkyClaims/wiki/Commands)
