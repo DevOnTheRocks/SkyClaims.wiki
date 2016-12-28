@@ -10,7 +10,7 @@ SkyClaims is an Island Management plugin that Integrates with [GriefPrevention](
 - Allows changing biomes of blocks, chunk or entire Islands.
 
 ## Commands
-[Commands](https://github.com/Mohron/SkyClaims/wiki/Commands)
+- [Commands](https://github.com/Mohron/SkyClaims/wiki/Commands)
 
 ## Permissions
-[Permissions](https://github.com/Mohron/SkyClaims/blob/development/src/main/java/net/mohron/skyclaims/Permissions.java)
+- [Permissions](https://github.com/Mohron/SkyClaims/blob/development/src/main/java/net/mohron/skyclaims/Permissions.java)
