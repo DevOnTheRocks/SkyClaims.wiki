@@ -1,6 +1,6 @@
 # Welcome to the SkyClaims wiki!
 
-SkyClaims is an Island Management plugin that Integrates with [GriefPrevention].(https://github.com/MinecraftPortCentral/GriefPrevention/)
+SkyClaims is an Island Management plugin that Integrates with [GriefPrevention](https://github.com/MinecraftPortCentral/GriefPrevention/).
 
 ## Features
 - Allows simple creation of Islands for players
