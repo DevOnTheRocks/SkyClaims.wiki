@@ -5,3 +5,5 @@ SkyClaims islands uses a standardized layout. Only one island will be generated 
 ## Island Placement
 
 Island placement is planned to be done as an outward spiral from Region 0,0. At time of setup, you will be able to reserve an odd perfect square (1, 9, 25 etc) of regions for a spawn/admin area if you chose to not utilize a separate dimension for this purpose. This creates a cool effect where all the Islands will circle around the spawn in a neat neighborhood.
+
+![Spiral Layout](http://i40.tinypic.com/9thdtc.png)
