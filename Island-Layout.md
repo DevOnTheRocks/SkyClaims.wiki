@@ -8,9 +8,10 @@ Isolating each island to its own region also help simplify rollbacks and minimiz
 
 ## Island Placement
 
-Island placement is planned to be done as an outward spiral from Region 0,0.
-At time of setup, you will be able to reserve a square of regions for a spawn/admin area.
-If you choose utilize a separate dimension for this purpose, leaving the default 1 spawn region is highly recommended.
-This creates a cool effect where all the Islands circle around the spawn in an awesome neighborhood!
+Island placement is done as an outward spiral from region 0,0.
+At time of setup, you will be able to reserve a square number of regions for a spawn/admin area.
+If you choose utilize a separate dimension for this purpose, region 0,0 will still be reserved for world spawn!
+This creates an effect where all the islands circle around the spawn in an awesome neighborhood!
+Regions with deleted islands will be reutilized by the island generator upon the next island creation.
 
 ![Spiral Layout](images/SpiralLayout.png)
