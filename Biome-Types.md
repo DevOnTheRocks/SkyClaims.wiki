@@ -10,8 +10,8 @@ hell
 desert_m
 mushroomislandshore
 extreme_hills_edge
-extreme_hills+
-extreme_hills+_m
+extreme_hills_plus
+extreme_hills_plus_m
 savanna
 birch_forest_hills_m
 ice_plains_spikes
