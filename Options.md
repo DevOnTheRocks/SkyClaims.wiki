@@ -2,6 +2,9 @@
 Options are like configs but they are set using your permissions plugin and can be set per player/group or in any context
  supported by your permissions plugin.
 
+Example:
+`lp group default meta setskyclaims.initial-size 240`
+
 ## Available Options
 
 | Option | Value | Description |
