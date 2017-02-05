@@ -6,9 +6,9 @@ Options can also be defined in specific contexts (_server, world, claim, etc_) w
 
 | Option | Value | Description |
 | ------ | ----- | ----------- |
-| `skyclaims.default-schematic` | **Default:** _island_<br />Accepts a schematic name | The schematic that will be used when `is create` is used without a supplied schematic |
-| `skyclaims.default-biome` | **Default:** _none_<br />Accepts a [Biome Type](/DevOnTheRocks/SkyClaims/wiki/Biome-Types) | The [Biome Type](/DevOnTheRocks/SkyClaims/wiki/Biome-Types) to use, if any, to set an island to on creation |
-| `skyclaims.initial-size` | **Default:** _48_<br />Accepts 8-255 | Half of the width of an island in blocks used to claim the player's usable space  |
+| `skyclaims.default-schematic` | **Default:** _island_<br />Accepts a schematic name | The schematic that will be used when `is create` is used without a supplied schematic. |
+| `skyclaims.default-biome` | **Default:** _none_<br />Accepts a [Biome Type](/DevOnTheRocks/SkyClaims/wiki/Biome-Types) | The [Biome Type](/DevOnTheRocks/SkyClaims/wiki/Biome-Types) to use, if any, to set an island to on creation. |
+| `skyclaims.initial-size` | **Default:** _48_<br />Accepts 8-255 | Half of the width of an island in blocks used to claim the player's usable space. Default option creates 96x96 claims.  |
 
 ###Example Usage 
 **LuckPerms:** `lp group default meta setskyclaims.initial-size 240`
