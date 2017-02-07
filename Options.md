@@ -11,4 +11,4 @@ Options can also be defined in specific contexts (_server, world, claim, etc_) w
 | `skyclaims.initial-size` | **Default:** _48_<br />Accepts 8-255 | Half of the width of an island in blocks used to claim the player's usable space. _Default value creates 96x96 claims._ |
 
 ###Example Usage 
-**LuckPerms:** `lp group default meta set setskyclaims.initial-size 240`
+**LuckPerms:** `lp group default meta set skyclaims.initial-size 240`
