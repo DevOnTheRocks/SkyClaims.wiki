@@ -5,13 +5,13 @@
 | --------------- | ----------- | ---------- |
 | `skyclaims`<br />`island`<br />`is` | Main command used to run other commands or display help | `none` |
 | `is help` | Displays info on command usage, if player has permission to use a command | `skyclaims.command.help` |
-| `is create [schematic]` | Used by a Player to create an Island | `skyclaims.command.create`<br />_*may require [argument perms](#command-arguments)_ |
+| `is create [schematic]` | Used by a Player to create an Island | `skyclaims.command.create`<br />_*supports [argument perms](#command-arguments)_ |
 | `is expand [blocks]` | Used by a Player to expand their Island's size | `skyclaims.command.expand` |
 | `is list` | Display a list of Islands | `skyclaims.command.list`<br />others: `skyclaims.admin.list` |
 | `is lock`<br />`is unlock` | used to lock/unlock an island from visitors | `skyclaims.command.lock` |
 | `is info [player]` | Displays information about your island or the designated player's island | `skyclaims.command.info`<br />others: `skyclaims.admin.info` |
 | `is setspawn` | Used by a Player to set the spawn of the current Island | `skyclaims.command.setspawn` |
-| `is setbiome <biome> [target]` | Used by a Player to set the biome of a block, chunk, or island (default: island) | `skyclaims.command.setbiome`<br />_*may require [argument perms](#command-arguments)_ |
+| `is setbiome <biome> [target]` | Used by a Player to set the biome of a block, chunk, or island (default: island) | `skyclaims.command.setbiome`<br />_*supports [argument perms](#command-arguments)_ |
 | `is spawn [player]`<br />`is tp [player]` | Used to telport to the spawn of your or the player specified's island | `skyclaims.command.spawn`<br />others: `skyclaims.admin.spawn` |
 
 ## Command Arguments
