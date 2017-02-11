@@ -6,6 +6,7 @@
 | `skyclaims`<br />`island`<br />`is` | Main command used to run other commands or display help | `none` |
 | `is help` | Displays info on command usage, if player has permission to use a command | `skyclaims.command.help` |
 | `is create [schematic]` | Used by a Player to create an Island | `skyclaims.command.create` |
+| `is expand [blocks]` | Used by a Player to expand their Island's size | `skyclaims.command.expand` |
 | `is list` | Display a list of Islands | `skyclaims.command.list`<br />others: `skyclaims.admin.list` |
 | `is lock`<br />`is unlock` | used to lock/unlock an island from visitors | `skyclaims.command.lock` |
 | `is info [player]` | Displays information about your island or the designated player's island | `skyclaims.command.info`<br />others: `skyclaims.admin.info` |
