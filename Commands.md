@@ -6,7 +6,7 @@
 | `skyclaims`<br />`island`<br />`is` | Main command used to run other commands or display help. | `none` |
 | `is help` | Displays info on command usage, if player has permission to use a command. | `skyclaims.command.help` |
 | `is create [schematic]` | Used by a player to create an island. | `skyclaims.command.create`<br />_*supports [argument perms](#command-arguments)_ |
-| `is reset` | Used by a player to reset their island. (Note: **Resets players inventory!**) | `skyclaims.command.reset` |
+| `is reset [schematic]` | Used by a player to reset their island. (Note: **Resets player's inventory!**) | `skyclaims.command.reset`<br />_*supports [argument perms](#command-arguments)_ |
 | `is expand [blocks]` | Used by a Player to expand their Island's size. | `skyclaims.command.expand` |
 | `is list` | Displays a list of Islands. | `skyclaims.command.list`<br />others: `skyclaims.admin.list` |
 | `is lock`<br />`is unlock` | Used to lock/unlock an island to visitors. | `skyclaims.command.lock` |
@@ -20,7 +20,7 @@
 
 | Command Argument | Description | Permission |
 | --------------- | ----------- | ---------- |
-| _create_ - `[schematic]` | use to give access to specific schematics beyond the default | `skyclaims.arguments.schematics.<schematic>` |
+| _create/reset_ - `[schematic]` | use to give access to specific schematics beyond the default | `skyclaims.arguments.schematics.<schematic>` |
 | _setbiome_ - `<biome>` | use to limit access to specific biome types | `skyclaims.arguments.biomes.<biome>` |
 | _setbiome_ - `[target]` | use to limit access to different sized targets | `skyclaims.arguments.block`<br />`skyclaims.arguments.chunk` |
 
