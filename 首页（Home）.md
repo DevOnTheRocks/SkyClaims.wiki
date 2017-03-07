@@ -11,6 +11,6 @@ SkyClaims是一个依赖于[GriefPrevention](/MinecraftPortCentral/GriefPreventi
 
 ### [命令](命令（Commands）)
 
-### [权限管理](/DevOnTheRocks/SkyClaims/blob/development/src/main/java/net/mohron/skyclaims/permissions/Permissions.java)
+### [权限管理](命令（Commands）)
 
 ### [设置](设置（Options）)
