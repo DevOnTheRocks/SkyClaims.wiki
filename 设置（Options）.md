@@ -7,7 +7,7 @@
 | 设置 | 参数 | 描述 |
 | ------ | ----- | ----------- |
 | `skyclaims.default-schematic` | **默认值：** _island_<br />接受任意空岛模板名称 | 当`is create`指令参数为空时候的默认值 |
-| `skyclaims.default-biome` | **默认值：** _空_<br />Accepts a [生物群落类别(]/DevOnTheRocks/SkyClaims/wiki/生物群落类别（Biome-Types）) | 设置[生物群落类别](/DevOnTheRocks/SkyClaims/wiki/生物群落类别（Biome-Types）)，只有设置了此项，您才能在您的空岛修改相应的生物类别 |
+| `skyclaims.default-biome` | **默认值：** _空_<br />Accepts a [生物群落类别](/DevOnTheRocks/SkyClaims/wiki/生物群落类别（Biome-Types）) | 设置[生物群落类别](/DevOnTheRocks/SkyClaims/wiki/生物群落类别（Biome-Types）)，只有设置了此项，您才能在您的空岛修改相应的生物类别 |
 | `skyclaims.initial-size` | **默认值：** _48_<br />取值范围：8-256 | 二分之一的两空岛间距离 _默认建立一个范围为 96 x 96 的空岛_ |
 | `skyclaims.max-size` | **默认值：** _64_<br />取值范围： `最大值`-256 | 二分之一空岛最大宽度。本项取值限制的是`/is expand`命令的取值范围 |
 
