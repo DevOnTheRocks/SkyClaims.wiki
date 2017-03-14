@@ -1,7 +1,7 @@
 # Schematics
 Schematics是一个可以存储所选区域所有有方块最后编辑状态的工具。 
 如果你之前用过WorldEdit，那么你应该对于这个工具很熟悉了。
-**_SkyClaims仅仅支持Sponge生成的Schematics(see below)而不是WorldEdit生成的Schematics._**
+**_SkyClaims仅仅支持Sponge生成的Schematics(详情见下文)而不是WorldEdit生成的Schematics._**
 
 ## 创建一个Schematic
 你必须拥有使用[`isa cs`](命令（Commands）)的权限，然后用金斧来选定一个区域。（左键/右键所选区域对角线上的点）。
