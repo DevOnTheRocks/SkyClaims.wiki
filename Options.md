@@ -4,12 +4,15 @@ Options can also be defined in specific contexts (_server, world, claim, etc_) w
 
 ## Available Options
 
-| Option | Value | Description |
-| ------ | ----- | ----------- |
-| `skyclaims.default-schematic` | **Default:** _island_<br />Accepts a schematic name | The schematic that will be used when `is create` is used without a supplied schematic. |
-| `skyclaims.default-biome` | **Default:** _none_<br />Accepts a [Biome Type](/DevOnTheRocks/SkyClaims/wiki/Biome-Types) | The [Biome Type](/DevOnTheRocks/SkyClaims/wiki/Biome-Types) to use, if any, to set an island to on creation. |
-| `skyclaims.min-size` | **Default:** _48_<br />Accepts 8-256 | Half of the width of an island in blocks used to claim the player's usable space. _Default value creates 96x96 claims._ |
-| `skyclaims.max-size` | **Default:** _64_<br />Accepts `initial-size`-256 | Half of the max width of an island. Limits use of `/is expand` beyond this value. |
+| Option | Description |
+| ------ | ----------- |
+| `skyclaims.default-schematic` | The schematic that will be used when `is create` is used without a supplied schematic. |
+| `skyclaims.default-biome` | The [Biome Type](/DevOnTheRocks/SkyClaims/wiki/Biome-Types) to use, if any, to set an island to on creation. |
+| `skyclaims.min-size` | **Half** of the width of an island in blocks used to claim the player's usable space. _Accepts 8 - 256_ |
+| `skyclaims.max-size` | **Half** of the max width of an island. Limits use of `/is expand` beyond this value. _Accepts min-size - 256_ |
+
+### Default Values
+Options may have their default values set in the SkyClaims config. If you intend to have the same options set for all players/groups, you only need to change the option values in the config.
 
 ### Examples (LuckPerms)
 - `lp group default meta set skyclaims.default-schematic sf3` **->** islands will be made using sf3.schematic
