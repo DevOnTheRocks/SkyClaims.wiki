@@ -16,6 +16,7 @@
 > SkyClaims does not affect world generation in any way. You must use Sponge, another plugin or a mod to control world generation. Sponge offers the `sponge:void` world generation modifier that can be used in the world.conf Sponge config of that world or with world management plugins such as Nucleus or Project Worlds. The Forge mods YUNoMakeGoodMap or Garden of Glass may also be used to configure void generation.
 
 > （译者：个人建议使用sponge的设置或者Minecraft里面自带的那个空白世界设定）
+
 > SkyClaims不能够影响世界生成，所以你需要利用sponge或者其他世界管理插件或者mod来生成世界。如：
 > 1.sponge提供了一个`sponge:void`的选项在world.conf文件配置里面。
 > 2.其他世界管理插件如 Nucleus 或者 Project Worlds。forge mod如 YUNoMakeGoodMap 或者 Garden of Glass 也可以生成空白世界。
