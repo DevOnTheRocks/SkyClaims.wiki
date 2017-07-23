@@ -16,7 +16,7 @@
 | `is setbiome <biome> [target]` | 设置空岛生物群系，可以指定单独区域 (默认：全岛) | `skyclaims.command.setbiome`<br />_*supports [argument perms](#command-arguments)_ |
 | `is spawn [player]`<br />`is tp [player]` | 传送到自己的或者指定玩家的空岛出生点 | `skyclaims.command.spawn`<br />其他人： `skyclaims.admin.spawn` |
 
-### 完整指令
+### 需要其他插件支持的指令
 
 | 命令 (简写) | 描述 | 权限 |
 | --------------- | ----------- | ---------- |
