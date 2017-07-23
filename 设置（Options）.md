@@ -4,12 +4,19 @@
 
 ## 可选设置
 
-| 设置 | 参数 | 描述 |
-| ------ | ----- | ----------- |
-| `skyclaims.default-schematic` | **默认值：** _island_<br />接受任意空岛模板名称 | 当`is create`指令参数为空时候的默认值 |
-| `skyclaims.default-biome` | **默认值：** _空_<br />取值：[生物群落类别](/DevOnTheRocks/SkyClaims/wiki/生物群落类别（Biome-Types）) | 设置[生物群落类别](/DevOnTheRocks/SkyClaims/wiki/生物群落类别（Biome-Types）)，只有设置了此项，您才能在您的空岛修改相应的生物类别 |
-| `skyclaims.initial-size` | **默认值：** _48_<br />取值范围：8-256 | 二分之一的两空岛间距离 _默认建立一个范围为 96 x 96 的空岛_ |
-| `skyclaims.max-size` | **默认值：** _64_<br />取值范围： `最大值`-256 | 二分之一空岛最大宽度。本项取值限制的是`/is expand`命令的取值范围 |
+| 选项 | 描述 |
+| ------ | ----------- |
+| `skyclaims.default-schematic` | 没有给定指定模板时候使用的默认模板 |
+| `skyclaims.default-biome` | 默认的[生物群落类别](/DevOnTheRocks/SkyClaims/wiki/%E7%94%9F%E7%89%A9%E7%BE%A4%E8%90%BD%E7%B1%BB%E5%88%AB%EF%BC%88Biome-Types%EF%BC%89)如果为空，则设定为岛屿生物类别 |
+| `skyclaims.min-size` | 空岛方块宽度的**一半**用来声明玩家可用空间。<br /> _取值范围： 8 - 256_ |
+| `skyclaims.max-size` | 空岛最大宽度的**一半**。 命令 `/is expand` 的范围超出这个值。<br /> _取值范围： **min-size** - 256_ |
+| `skyclaims.max-spawns` | 生成生物的最大数量。<br /> _0到disable_ |
+| `skyclaims.max-spawns.hostile` | 敌对生物生成最大数量。<br /> _0 to disable_ |
+| `skyclaims.max-spawns.passive` | 半敌对生物生成最大数量<br /> _0 to disable_ |
+| `skyclaims.expiration` | 不活跃空岛的删除时限（天）。<br /> _0 to disable_ |
+
+### 默认值
+SkyClaims配置文件中可能含有他们的默认设置。如果你希望所有的玩家和分组有相同的配置，你只需要修改配置文件中的值即可。
 
 ###例子(以LuckPerms为例)
 - `lp group default meta set skyclaims.default-schematic sf3` **->** 空岛模板默认使用sf3.schematic
