@@ -24,11 +24,11 @@
 | `is home` | 传送到空岛的home点 **\*需要插件Nucleus支持** | `skyclaims.command.home` |
 
 ## 命令参数
-**命令参数有以下几种：**
+**以下命令参数的权限检查可以通过配置SkyClaims的配置文件来打开/关闭**
 
 | 参数 | 描述 | 权限 |
 | --------------- | ----------- | ---------- |
-| _新建/重建_ - `[schematic]` | 建立非默认空岛模板指令 | `skyclaims.arguments.schematics.<schematic>` |
+| _create/reset_ - `[schematic]` | 建立非默认空岛模板指令 | `skyclaims.arguments.schematics.<schematic>` |
 | _setbiome_ - `<biome>` | 限制生物群系的更改<br />（译者注：这里设置哪种生物群系，哪种生物群系才能设置） | `skyclaims.arguments.biomes.<biome>` |
 | _setbiome_ - `[target]` | 限制生物群系大小 | `skyclaims.arguments.block`<br />`skyclaims.arguments.chunk` |
 
