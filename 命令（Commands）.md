@@ -7,6 +7,7 @@
 | `is help` | 显示帮助 | `skyclaims.command.help` |
 | `is create [schematic]` | 创建一个空岛 | `skyclaims.command.create`<br />_*supports [argument perms](#command-arguments)_ |
 | `is reset [schematic]` | 创建空岛 <br />(**注意！**：重建空岛会清空所有物品且不可逆) | `skyclaims.command.reset`<br />_*supports [argument perms](#command-arguments)_ |
+| `is regen [schematic]` | 恢复用户的岛屿 | `skyclaims.command.regen`<br />_*supports [argument perms](#command-arguments)_ |
 | `is expand [blocks]` | 扩大空岛面积 | `skyclaims.command.expand` |
 | `is list` | 显示所有空岛列表 | `skyclaims.command.list`<br />others: `skyclaims.admin.list` |
 | `is lock`<br />`is unlock` | 空岛是否上锁，<br />注意：如果上锁，游客将不可访问你的空岛 | `skyclaims.command.lock` |
