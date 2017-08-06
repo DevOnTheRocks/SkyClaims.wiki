@@ -2,7 +2,7 @@
 
 ## How do I prevent players from building outside their islands?
 ## 我如何阻止玩家在岛外放置方块
-> By default GriefPrevention allows players to build in the wilderness (unclaimed areas). To limit players from building outside their island, (claimed area) permission to `place-block`s must be denied in the wilderness using [GP flags](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags). _At this time it is not possible for plugins to set flags using the GP API so it must be done manually._
+> ~By default GriefPrevention allows players to build in the wilderness (unclaimed areas). To limit players from building outside their island, (claimed area) permission to `place-block`s must be denied in the wilderness using [GP flags](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags).~ **Update to Beta 23+ to have these flags set automatically.**
 
 > 在GriefPrevention（后文用GP代替）权限管理中，默认玩家可以在野外（即领地外）放置方块。所以如果要防止玩家在领地外放置方块，你需要用[GP flags](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags)来设置玩家在领地外的`place-block`权限为`denied`
 并且由于这个不是GP插件API的设置，你需要手动来完成这个设定。
