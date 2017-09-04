@@ -1,4 +1,6 @@
-### Supported Biome Type List
+## Supported Biome Types
+
+### Vanilla
 ```
 beach
 birch_forest
