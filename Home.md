@@ -11,6 +11,6 @@ SkyClaims is an Island Management plugin that Integrates with [GriefPrevention](
 
 ### [Commands](Commands)
 
-### [Permissions](/DevOnTheRocks/SkyClaims/blob/development/src/main/java/net/mohron/skyclaims/permissions/Permissions.java)
+### [Permissions](/DevOnTheRocks/SkyClaims/blob/sponge/api-5/src/main/java/net/mohron/skyclaims/permissions/Permissions.java)
 
 ### [Options](Options)
